@@ -40,3 +40,9 @@ just fix
 `.lint-links.toml`. If a private one is ever added, mark it 🔒 in the profile *and* exclude it
 in a new root `.lint-links.toml`: lychee runs unauthenticated, so the link would otherwise 404
 and fail the run.
+
+## Licence
+
+Copyright (c) 2026 Packcloser. This repository is documentation, under the
+[Creative Commons Attribution-ShareAlike 4.0 International](./LICENSE) licence: credit
+Packcloser, and share what you derive from it under the same terms.
